@@ -30,6 +30,10 @@ int main(void)
 
     loadCharacters(filename, &characters, &characterCount, &capacity);
 
+    printf("Size of one record: %zu bytes\n", sizeof(Character));
+    printf("Address of a local variable: %p\n", (void *)&characterCount);
+    printf("Address of record 0: %p\n", (void *)&characters[0]);
+
     do
     {
         displayMenu();
@@ -123,7 +127,7 @@ int main(void)
                     hp = 0;
                 }
                 getchar();
-                
+
                 updateCharacter(characters, characterCount,
                                 name, className, level, hp);
                 break;

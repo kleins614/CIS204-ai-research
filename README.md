@@ -214,3 +214,9 @@ Example AI Prompts:
 "Help me debug a segmentation fault caused by dynamic memory allocation."
 "Show an example of searching for a structure by name in C."
 "Review my C code and identify possible memory leaks."
+
+## Technical Decisions
+
+I improved the program by checking the return value of every scanf() call before using the data entered by the user. This prevents invalid input from being processed as valid data and helps avoid unexpected behavior.
+
+This solution is better because it improves input validation and makes the program more reliable. By checking user input, the program can detect errors and respond appropriately instead of using incorrect values.
