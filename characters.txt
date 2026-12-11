@@ -1,0 +1,4 @@
+Aldric,Warrior,10,250
+Novice,Mage,0,50
+Galthain,Cleric,0,0
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,aaaaaaaaaaaaaa,1,10
